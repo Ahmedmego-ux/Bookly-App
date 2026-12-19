@@ -1,16 +1,33 @@
-# booklyapp
+# Bookly App
 
-A new Flutter project.
+A book store app built in Flutter: browse books on the home screen and search for a title.
 
-## Getting Started
+## Tech
 
-This project is a starting point for a Flutter application.
+- Flutter / Dart
+- `flutter_bloc` (Bloc) for state management
+- Clean Architecture layering with `dartz` `Either` results
+- `get_it` for dependency injection and `go_router` for navigation
+- `dio` for REST API calls
+- `cached_network_image`, `flutter_svg` and `google_fonts` for the UI
 
-A few resources to get you started if this is your first Flutter project:
+## Project structure
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+```
+lib/
+  core/                 # shared widgets, theme, network, errors
+  Features/
+    home/               # book list + book model and repository
+    search/             # search screen and repository
+    splash/
+  main.dart
+```
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Run it
+
+```bash
+flutter pub get
+flutter run
+```
+
+Built as a learning project while working through Flutter architecture and state management.
